@@ -1,0 +1,117 @@
+{
+    "premiumPrice": 250,
+    "esewaId": "9869399729",
+    "premiumInfoVideoId": "0i0XF7uyOLI",
+    "XP_PER_QUIZ": 10,
+    "XP_PER_LEVEL": 100,
+    "XP_PER_BRAIN_BREAK": 5,
+    "validSymbolNumbers": ["S001", "S002", "S003", "021052854", "04803820", "S004", "S005", "03607811", "4444", "7777", "S006", "S007", "S008", "S009", "S010", "S011", "S012", "S013", "S014", "S015", "S016", "S017", "S018", "S019", "S020", "S021", "S022", "S023", "S024", "S025", "S026", "S027", "S028", "S029", "S030", "S031", "S032", "S033", "S034", "S035", "S036", "S037", "S038", "S039", "S040", "S041", "S042", "S043", "S044", "S045", "S046", "S047", "S048", "S049", "S050", "S051", "S052", "S053", "S054", "S055", "S056", "S057", "S058", "S059", "S060", "S061", "S062", "S063", "S064", "S065", "S066", "S067", "S068", "S069", "S070", "S071", "S072", "S073", "S074", "S075", "S076", "S077", "S078", "S079", "S080", "S081", "S082", "S083", "S084", "S085", "S086", "S087", "S088", "S089", "S090", "S091", "S092", "S093", "S094", "S095", "S096", "S097", "S098", "S099", "S100"],
+    "dailyQuizzes": [
+        {"day": 1, "subject": "Mixed", "title": "Mixed Subject Challenge", "link": "https://ganeshdahal-hue.github.io/mix/", "isPremium": false},
+        {"day": 2, "subject": "Science", "title": "Physics Practice Test", "link": "https://ganeshdahal-hue.github.io/physis/", "isPremium": false},
+        {"day": 3, "subject": "English", "title": "Grammar Essentials", "link": "https://ganeshdahal-hue.github.io/english/", "isPremium": false},
+        {"day": 4, "subject": "GK", "title": "World Geography", "link": "https://ganeshdahal-hue.github.io/GK/", "isPremium": false},
+        {"day": 5, "subject": "Science", "title": "Physics Fundamentals", "link": "https://ganeshdahal-hue.github.io/physic/", "isPremium": false},
+        {"day": 6, "subject": "Math", "title": "Geometry Challenge", "link": "https://ganeshdahal-hue.github.io/mathematic/", "isPremium": false},
+        {"day": 7, "subject": "English", "title": "Vocabulary Boost", "link": "https://ganeshdahal-hue.github.io/english-set/", "isPremium": false},
+        {"day": 8, "subject": "GK", "title": "History Trivia", "link": "https://ganeshdahal-hue.github.io/GKK-/", "isPremium": false},
+        {"day": 9, "subject": "Science", "title": "Biology Essentials", "link": "https://ganeshdahal-hue.github.io/chemistry/", "isPremium": true},
+        {"day": 10, "subject": "English", "title": "Reading Comprehension", "link": "https://ganeshdahal-hue.github.io/grammar/", "isPremium": false},
+        {"day": 11, "subject": "GK", "title": "Science Trivia", "link": "https://ganeshdahal-hue.github.io/GK-2/", "isPremium": false},
+        {"day": 12, "subject": "Science", "title": "Physics Advanced", "link": "https://ganeshdahal-hue.github.io/physicscience-/", "isPremium": false},
+        {"day": 13, "subject": "Scholarship", "title": "Scholarship Strategies", "link": "https://ganeshdahal-hue.github.io/scholarship-/", "isPremium": false},
+        {"day": 14, "subject": "Scholarship", "title": "Balen Exam Insights", "link": "https://ganeshdahal-hue.github.io/balenscholar/", "isPremium": false},
+        {"day": 15, "subject": "Scholarship", "title": "Balen Prep Challenge", "link": "https://ganeshdahal-hue.github.io/balenscholarshipp/", "isPremium": true},
+        {"day": 16, "subject": "Mixed", "title": "General Knowledge Mastery", "link": "https://ganeshdahal-hue.github.io/GKK/", "isPremium": true},
+        {"day": 17, "subject": "Scholarship", "title": "Mixed Subject Challenge", "link": "https://ganeshdahal-hue.github.io/Balen-quizz-/", "isPremium": true},
+        {"day": 18, "subject": "Scholarship", "title": "Balen Success Guide", "link": "https://ganeshdahal-hue.github.io/balenganesh/", "isPremium": true},
+        {"day": 19, "subject": "Science", "title": "Biology Deep Dive", "link": "https://ganeshdahal-hue.github.io/biology-deep-dive/", "isPremium": true},
+        {"day": 20, "subject": "Mixed", "title": "Knowledge Booster", "link": "https://ganeshdahal-hue.github.io/newwquiz/", "isPremium": true},
+        {"day": 21, "subject": "Mixed", "title": "Ultimate Trivia", "link": "https://ganeshdahal-hue.github.io/newquizz-/", "isPremium": true},
+        {"day": 22, "subject": "Mixed", "title": "Daily Brain Challenge", "link": "https://ganeshdahal-hue.github.io/todayquiz/", "isPremium": true},
+        {"day": 23, "subject": "Mixed", "title": "Biology Bonus", "link": "https://ganeshdahal-hue.github.io/biology-bonus/", "isPremium": true},
+        {"day": 24, "subject": "Mixed", "title": "All-Round Quiz", "link": "https://ganeshdahal-hue.github.io/newwquizzz/", "isPremium": true},
+        {"day": 25, "subject": "Mixed", "title": "Scholarship Prep Quiz", "link": "https://ganeshdahal-hue.github.io/ganeshquiz/", "isPremium": true},
+        {"day": 26, "subject": "Mixed", "title": "Comprehensive Quiz", "link": "https://ganeshdahal-hue.github.io/newquizall/", "isPremium": true},
+        {"day": 27, "subject": "Mixed", "title": "Grand Final Quiz", "link": "https://ganeshdahal-hue.github.io/new-quiz/", "isPremium": true},
+        {"day": 28, "subject": "Mixed", "title": "Ultimate Challenge Quiz", "link": "https://ganeshdahal-hue.github.io/newquizzzzzzzz/", "isPremium": true},
+        {"day": 29, "subject": "Mixed", "title": "General Knowledge Quiz 1", "link": "https://ganeshdahal-hue.github.io/newquiz1/", "isPremium": true},
+        {"day": 30, "subject": "Mixed", "title": "General Knowledge Quiz 2", "link": "https://ganeshdahal-hue.github.io/newquiz-2-/", "isPremium": true}
+    ],
+    "resources": [
+        {
+            "category": "Premium Materials",
+            "items": [
+                {"title": "Bridge Course Book", "fileId": "1lUuQUNbDakJIGCUPdDJ4Dt9z_iBNxf07", "tags": ["book", "core"]},
+                {"title": "Advance Mathematics Book", "fileId": "1DpIqrtanBnn5cWdXPCY6c18NdtnwKGRl", "tags": ["book", "math"]},
+                {"title": "Saint Xavier 20 Practice Set", "fileId": "1AnPNaUzF69Ctqk5nz_j0WPPn2ThMV4ui", "tags": ["practice-set", "st-xavier"]},
+                {"title": "Top 300 MCQs", "fileId": "1wakykGdveh3O5EN7y05DUChBKYs9HW3V", "tags": ["mcq", "mixed"]}
+            ]
+        },
+        {
+            "category": "Free Resources",
+            "items": [
+                {"title": "Daily Updated PDF", "link": "https://drive.google.com/drive/folders/1On-EmwuZ6yyRFKixIneRA9ZjLsX_ally?usp=drive_link", "tags": ["pdf", "daily"]},
+                {"title": "Sample Questions", "link": "https://drive.google.com/file/d/1DksWWHY6JQUFzOy2Jv97HPlsgD0WNHVo/view?usp=drive_link", "tags": ["mcq", "mixed"]},
+                {"title": "SEE Gear Up Book", "link": "https://drive.google.com/file/d/1uypKarUcoYgDnD0pISv96-8r9UTKhU6O/view?usp=sharing", "tags": ["book", "core"]}
+            ]
+        }
+    ],
+    "videos": [
+        {"title": "All About Balen Exam", "link": "#"},
+        {"title": "How to Fill Balen Scholarship Form", "link": "#"},
+        {"title": "How to Check SEE Result", "link": "#"},
+        {"title": "Balen Exam Tips", "link": "#"}
+    ],
+    "notices": [
+        {"id": 3, "title": "New Video Guide Added", "date": "August 2, 2024", "content": "We've added a new video guide on exam strategies. <a href='https://www.youtube.com' target='_blank' rel='noopener noreferrer' class='text-blue-500 hover:underline'>Click here to watch!</a>", "type": "Update"},
+        {"id": 2, "title": "Weekly Quiz Competition Schedule", "date": "July 28, 2024", "content": "Our weekly live quiz competition will now be held every Monday, Wednesday, and Saturday at 8:00 PM.", "type": "Announcement"},
+        {"id": 1, "title": "Form Submission Deadline Approaching", "date": "July 25, 2024", "content": "Please remember that the deadline for the official Balen Scholarship form submission is approaching.", "type": "Important"}
+    ],
+    "faqs": [
+        {
+            "category": "Eligibility & General",
+            "items": [
+                {"question": "Who can apply for the scholarship?", "answer": "Any student who passed SEE with at least 1.6 GPA from either a community or institutional school in Nepal. Priority is given to community school students, underrepresented groups, and those with financial need."},
+                {"question": "Do I need to be from Kathmandu?", "answer": "No, students from all over Nepal can apply. However, priority is given to students studying in schools under Kathmandu Metropolitan City."}
+            ]
+        },
+        {
+            "category": "Application Process",
+            "items": [
+                {"question": "What documents do I need to apply?", "answer": "<p>You need:</p><ul class='list-disc pl-5'><li>SEE Admit Card & Marksheet</li><li>Passport-sized photo</li><li>Citizenship or birth certificate</li><li>School recommendation letter</li></ul>"},
+                {"question": "Do I need to pay any fee to apply?", "answer": "No, the application is completely free of cost."}
+            ]
+        }
+    ],
+    "competitionResults": {
+        "podium": [
+            {"rank": 1, "name": "John Doe", "symbol": "S001", "score": "95%", "img": "https://i.pravatar.cc/150?u=john", "medal": "🏆", "color": "amber"},
+            {"rank": 2, "name": "Ganesh Dahal", "symbol": "S002", "score": "90%", "img": "https://raw.githubusercontent.com/ganeshdahal-HUE/practicece/6684a6cfa40eda8be7402689857a23575f0b723a/494645815_122099085086862980_1698079942897814974_n.jpg", "medal": "🥈", "color": "slate"},
+            {"rank": 3, "name": "Alex Johnson", "symbol": "S003", "score": "85%", "img": "https://i.pravatar.cc/150?u=alex", "medal": "🥉", "color": "orange"}
+        ],
+        "table": [
+            {"rank": 4, "name": "Player 4", "symbol": "S004", "score": "80%"},
+            {"rank": 5, "name": "Player 5", "symbol": "S005", "score": "78%"}
+        ]
+    },
+    "leaderboardData": [
+        {"rank": 1, "name": "Ganesh", "symbol": "S002", "score": 115, "medal": "🏆"}
+    ],
+    "entertainment": {
+        "brainTeasers": [
+            {"question": "Which planet is known as the Red Planet?", "options": ["Earth", "Mars", "Jupiter", "Saturn"], "correctAnswer": "Mars"}
+        ],
+        "motivationalQuotes": [
+            {"quote": "The secret of getting ahead is getting started.", "author": "Mark Twain"}
+        ],
+        "riddles": [
+            {"riddle": "I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?", "answers": ["an echo", "echo"]}
+        ]
+    },
+    "achievementsList": {
+        "FIRST_QUIZ": {"id": "FIRST_QUIZ", "title": "First Step", "icon": "fas fa-shoe-prints"},
+        "ALL_QUIZZES": {"id": "ALL_QUIZZES", "title": "Quiz Master", "icon": "fas fa-trophy"},
+        "PREMIUM_USER": {"id": "PREMIUM_USER", "title": "Premium Supporter", "icon": "fas fa-star"}
+    }
+}
